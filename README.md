@@ -1,9 +1,8 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=140&section=header&text=Jaehan%20Kim&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=SAP%20Cloud%20%26%20Backend%20Developer%20%7C%20Java%20%C2%B7%20Kotlin%20%C2%B7%20Local%20AI&descSize=16&descAlignY=65)
+![Header](./banner.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kim-jaehan-cs/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jaehan.kim@studmail.w-hs.de)
 [![Location](https://img.shields.io/badge/NRW%2C%20Germany-334155?style=flat-square&logo=googlemaps&logoColor=white)](#)
-### Hi, I'm Jaehan Kim
 
 Computer Science student (M.Sc. track at Westfälische Hochschule) based in NRW, Germany, focusing on **SAP Cloud & Backend Development (ABAP, RAP, CAP)**, **Java/Spring Boot**, and **Local AI / Data Analytics**.
 
