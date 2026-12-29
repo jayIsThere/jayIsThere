@@ -1,0 +1,11 @@
+<svg width="850" height="140" viewBox="0 0 850 140" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="850" height="140" rx="10" fill="url(#bg)" />
+  <text x="425" y="64" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f8fafc" text-anchor="middle">Jaehan Kim</text>
+  <text x="425" y="98" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">Software Developer  |  Java · Kotlin · SAP (ABAP / RAP / CAP)</text>
+</svg>
